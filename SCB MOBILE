@@ -1,0 +1,29 @@
+User has SCB Mobile Application installed for PK journey
+And user logs into SCB Mobile Application using valid credentials
+And user navigates to CA/SA NTB onboarding from the mobile application
+And I click on the "<Product>" for sc.com for "<Test Case>" with "<Scenario Name>"
+And I update values form "<Data Source>" to global variables for "<Scenario Name>" with "<No.applicants>" applicants
+Given I am on PK "/pk/product-details" page
+And I Authorise PK-Product Details page
+Given I am on PK "/pk/lead-information" page
+Then I fill PK-Pre-Super Shortform page with "<Scenario Name>" for "<No.applicants>" applicants
+Then I perform PK OTP Authentication
+Given I am on PK "/pk/id-information" page
+Then I fill PK-ID Information page with "<Scenario Name>" for "<No.applicants>" applicants
+And I click 'Save And Next' button
+Given I am on PK "/pk/dedupe-information" page
+Then I fill pk-dedupe-information page with "<Scenario Name>" for "<No.applicants>" applicants
+And I click 'Save And Next' button
+Given I am on PK "/pk/basic-information" page
+And I fill PK Personal and Employment Details with "<Scenario Name>" for "<No.applicants>" applicants
+And I click 'Save And Next' button
+Given I am on PK "/pk/basic-information-2" page
+And I fill PK basic-information Two "<Scenario Name>" for "<No.applicants>" applicants
+And I click 'Save And Next' button
+Given I am on PK "/pk/tax-information" page
+And I fill "CASA" PK Tax Declaration Details with "<Scenario Name>" for "<No.applicants>" applicants
+And I click 'Save And Next' button
+Given I am on PK "/pk/anticipated-account-usage" page
+And I fill PK Account Usage Details with "<Scenario Name>" for "<No.applicants>" applicants
+And I click 'Save And Next' button
+Given I am on PK "/pk/address-details" page
